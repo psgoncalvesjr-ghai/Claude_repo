@@ -6,11 +6,12 @@ entrada e saída, no estilo "tracing" que apps como o Claude Code exibem.
 
 O objetivo é comparar a **mesma ideia** implementada em stacks diferentes.
 
-| Stack | Pasta | Status |
-|---|---|---|
-| Node / TypeScript (com SDK) | [`node/`](./node) | pronto |
-| Python (com SDK) | `python/` | a fazer |
-| SSE puro (sem SDK) | `sse/` | a fazer |
+| Stack | Pasta | Auth | Status |
+|---|---|---|---|
+| Node / TypeScript (API crua) | [`node/`](./node) | API key | pronto |
+| Claude Agent SDK | [`agent-sdk/`](./agent-sdk) | **assinatura** | pronto |
+| Python (com SDK) | `python/` | API key | a fazer |
+| SSE puro (sem SDK) | `sse/` | API key | a fazer |
 
 ## A ideia em uma frase
 
