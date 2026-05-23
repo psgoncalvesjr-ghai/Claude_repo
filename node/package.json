@@ -1,0 +1,19 @@
+{
+  "name": "streaming-tool-trace-node",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Demo: como renderizar o streaming de tool calls do Claude (entrada/saida colapsaveis) num chat web.",
+  "scripts": {
+    "dev": "tsx server.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.98.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "tsx": "^4.22.3",
+    "typescript": "^6.0.3"
+  }
+}
